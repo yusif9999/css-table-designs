@@ -1,0 +1,103 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #faf8f5;
+    color: #4a3f35;
+    margin: 40px 80px;
+}
+
+h1{
+    text-align: center;
+    font-size: 36px;
+    color: #5c3a21;
+    margin-bottom: 24px;
+}
+
+.nav{
+    padding: 10px 20px;
+    text-align: center;
+    background-color: #eaddc5;
+    margin-bottom: 40px;
+    a{
+        display: inline-block;
+        margin: 0 10px;
+        padding: 10px 20px;
+        font-weight: bold;
+        font-size: 18px;
+        color: #5C3A21;
+        &:hover{
+            background-color: #5C3A21;
+            color: #fff;
+        }
+    }
+}
+
+h2{
+    border-bottom: 2px solid #5C3A21;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    margin-bottom: 50px;
+    thead{
+        background-color: #5C3A21;
+        color: #fff;
+        padding: 10px;
+        tr{
+            th{
+                padding: 15px;
+                text-align: center;
+                &:last-child{
+                    color: #d2691e;
+                }
+            }
+        }
+    }
+    tbody{
+        tr{
+            &:nth-child(2){
+                background-color: #fff3cd;
+                font-weight: bold;
+            }
+            td{
+                border: 1px solid lightsteelblue;
+                padding: 15px;
+                text-align: center;
+                &:last-child{
+                    color: #d2691e;
+                }
+            }
+            &:nth-child(odd){
+                background-color: white;
+            }
+        }
+    }
+    
+}
+
+#tableCenter{
+    tbody{
+        tr{
+            &:first-child{
+                background-color: #fff3cd;
+                font-weight: bold;
+            }
+            &:nth-child(2){
+                background-color: white;
+                font-weight: normal;
+            }
+            &:nth-child(3){
+                background-color: white;
+            }
+        }
+    }
+}
